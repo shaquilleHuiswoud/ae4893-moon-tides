@@ -1,0 +1,6 @@
+max relative error elastic k2: 1.5e-14, h2: 8.9e-16
+longest period: k2 = 1.50000, h2 = 2.50000 (fluid limit 1.5, 2.5)
+elastic rigidity for k2 = 0.02405: mu = 61.0 GPa
+Maxwell: mu = 61.0 GPa, eta = 8.25e+17 Pa s -> month k2 = 0.0241 Q = 36.7 | year k2 = 0.0241 Q = 2.9
+Andrade: mu = 64.5 GPa, eta = 1.60e+20 Pa s -> month k2 = 0.0241 Q = 36.7 | year k2 = 0.0256 Q = 17.5
+Maxwell low-viscosity branch: eta = 1.62e+11 Pa s gives Re(k2) = 1.500

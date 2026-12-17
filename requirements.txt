@@ -1,0 +1,5 @@
+numpy
+scipy
+matplotlib
+astropy
+delftide @ git+https://github.com/planetdyn/delftide@4a76d3fbb753eb36542ce15b19c2f91b0d0d00c8

@@ -1,0 +1,24 @@
+kappa = 8.15e-07 m2/s, R^2/kappa = 117.3 Gyr
+n_grid 20: max |T - T_analytical| = 6.7e-10 K, surface flux 5.7905 mW/m2 (HR/3 = 5.7905)
+n_grid 41: max |T - T_analytical| = 8.2e-11 K, surface flux 5.7905 mW/m2 (HR/3 = 5.7905)
+grid 20 vs 41: max difference 5.9e-10 K at steady state, 2.5e-03 K at 4.57 Gyr
+k =  1.0: kappa = 2.7e-07, R^2/kappa =  351.9 Gyr, hottest 2601 K at r = 56 km, t = 4.57 Gyr, T_centre now 2601 K
+k =  3.0: kappa = 8.2e-07, R^2/kappa =  117.3 Gyr, hottest 2591 K at r = 56 km, t = 4.57 Gyr, T_centre now 2591 K
+k = 10.0: kappa = 2.7e-06, R^2/kappa =   35.2 Gyr, hottest 2010 K at r = 56 km, t = 3.15 Gyr, T_centre now 1924 K
+   k =  1.0: above the peridotite solidus from 1.08 Gyr; today 73% of the volume (inner 1513 km)
+   k =  3.0: above the peridotite solidus from 1.42 Gyr; today 46% of the volume (inner 1289 km)
+   k = 10.0: above the peridotite solidus from 2.00 Gyr; today 0% of the volume (inner 168 km)
+   T > solidus of the viscosity law (1750 K) for k = 3 from 1.40 Gyr
+radiogenic power: 1.92e+12 W at formation, 5.06e+11 W today
+coupled, today's orbit: Im(k2) -4.6e-06 at 1 Gyr -> -1.7e-02 at 1.70 Gyr (max), -3.1e-03 today; P_tid today 3.10e+09 W
+   largest tidal/radiogenic ratio 0.019; centre temperature today 2577 K (without tides 2591 K)
+estimate along a(t): largest tidal/radiogenic ratio 5.72e-02 at 1.72 Gyr (a = 51.9 R_E, Im k2 = 1.7e-02)
+   t = 0.00 Gyr: a = 10.0 R_E, -Im(k2) = 7.0e-13, P_tid = 5.0e+05 W, P_rad = 1.9e+12 W
+   t = 0.09 Gyr: a = 33.1 R_E, -Im(k2) = 3.8e-11, P_tid = 3.4e+03 W, P_rad = 1.8e+12 W
+   t = 0.51 Gyr: a = 43.0 R_E, -Im(k2) = 3.9e-08, P_tid = 4.8e+05 W, P_rad = 1.5e+12 W
+   t = 1.01 Gyr: a = 47.8 R_E, -Im(k2) = 3.2e-06, P_tid = 1.8e+07 W, P_rad = 1.2e+12 W
+   t = 1.49 Gyr: a = 50.8 R_E, -Im(k2) = 2.0e-04, P_tid = 7.1e+08 W, P_rad = 9.7e+11 W
+   t = 2.00 Gyr: a = 53.1 R_E, -Im(k2) = 5.9e-03, P_tid = 1.5e+10 W, P_rad = 8.3e+11 W
+   t = 3.01 Gyr: a = 56.6 R_E, -Im(k2) = 7.7e-03, P_tid = 1.2e+10 W, P_rad = 6.5e+11 W
+   t = 4.57 Gyr: a = 60.3 R_E, -Im(k2) = 4.7e-03, P_tid = 4.6e+09 W, P_rad = 5.1e+11 W
+at a = 10 R_E tides equal radiogenic heating for -Im(k2) = 2.7e-06 (e = 0.055)

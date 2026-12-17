@@ -1,0 +1,35 @@
+reference  : T_cmb today 1856 K (max 1904 K at 1.00 Gyr), lid 470 km thick, q today 29.6 mW/m2, min viscosity today 1.0e+16 Pa s, max melt 0.31
+      1.00 Gyr: k2 month 0.2052 year 0.2246 | -Im k2 month 4.00e-02 year 5.62e-03 | h2 0.3446
+      3.00 Gyr: k2 month 0.0865 year 0.1477 | -Im k2 month 5.94e-02 year 1.31e-02 | h2 0.1453
+      4.57 Gyr: k2 month 0.0380 year 0.1054 | -Im k2 month 3.19e-02 year 1.68e-02 | h2 0.0638
+      tides (estimate on a(t)): largest tidal/radiogenic ratio 6.98e-01 at 421.7 Myr (a = 41.8 R_E); tides > radiogenic until never
+cold start : T_cmb today 1662 K (max 1662 K at 4.57 Gyr), lid 557 km thick, q today 27.0 mW/m2, min viscosity today 3.0e+19 Pa s, max melt 0.00
+      1.00 Gyr: k2 month 0.0227 year 0.0227 | -Im k2 month 3.81e-08 year 5.11e-07 | h2 0.0383
+      3.00 Gyr: k2 month 0.0227 year 0.0227 | -Im k2 month 5.17e-06 year 6.94e-05 | h2 0.0383
+      4.57 Gyr: k2 month 0.0227 year 0.0227 | -Im k2 month 1.19e-05 year 1.60e-04 | h2 0.0383
+      tides (estimate on a(t)): largest tidal/radiogenic ratio 2.32e-05 at 4568.7 Myr (a = 60.3 R_E); tides > radiogenic until never
+HPE in mantle: T_cmb today 1895 K (max 1951 K at 0.56 Gyr), lid 305 km thick, q today 23.0 mW/m2, min viscosity today 8.0e+14 Pa s, max melt 0.41
+      1.00 Gyr: k2 month 0.3489 year 0.3671 | -Im k2 month 1.03e-02 year 2.08e-02 | h2 0.5864
+      3.00 Gyr: k2 month 0.2303 year 0.2431 | -Im k2 month 3.58e-02 year 4.15e-03 | h2 0.3868
+      4.57 Gyr: k2 month 0.1703 year 0.1920 | -Im k2 month 4.20e-02 year 9.08e-03 | h2 0.2859
+      tides (estimate on a(t)): largest tidal/radiogenic ratio 1.73e+00 at 177.8 Myr (a = 36.6 R_E); tides > radiogenic until 237.1 Myr
+low HPE    : T_cmb today 1827 K (max 1867 K at 1.18 Gyr), lid 633 km thick, q today 27.5 mW/m2, min viscosity today 6.7e+16 Pa s, max melt 0.24
+      1.00 Gyr: k2 month 0.0594 year 0.1471 | -Im k2 month 5.52e-02 year 1.91e-02 | h2 0.0998
+      3.00 Gyr: k2 month 0.0271 year 0.0884 | -Im k2 month 1.69e-02 year 2.29e-02 | h2 0.0455
+      4.57 Gyr: k2 month 0.0232 year 0.0511 | -Im k2 month 4.56e-03 year 2.21e-02 | h2 0.0390
+      tides (estimate on a(t)): largest tidal/radiogenic ratio 1.14e+00 at 1.0 Myr (a = 11.2 R_E); tides > radiogenic until 1.0 Myr
+very low HPE: T_cmb today 1804 K (max 1838 K at 1.46 Gyr), lid 761 km thick, q today 26.4 mW/m2, min viscosity today 2.9e+17 Pa s, max melt 0.18
+      1.00 Gyr: k2 month 0.0236 year 0.0780 | -Im k2 month 8.75e-03 year 4.70e-02 | h2 0.0397
+      3.00 Gyr: k2 month 0.0230 year 0.0463 | -Im k2 month 3.62e-03 year 2.41e-02 | h2 0.0387
+      4.57 Gyr: k2 month 0.0228 year 0.0264 | -Im k2 month 8.12e-04 year 9.41e-03 | h2 0.0383
+      tides (estimate on a(t)): largest tidal/radiogenic ratio 1.71e+00 at 1.0 Myr (a = 11.2 R_E); tides > radiogenic until 1.8 Myr
+low solidus: T_cmb today 1707 K (max 1754 K at 1.00 Gyr), lid 438 km thick, q today 27.2 mW/m2, min viscosity today 9.3e+15 Pa s, max melt 0.31
+      1.00 Gyr: k2 month 0.2180 year 0.2419 | -Im k2 month 4.15e-02 year 8.14e-03 | h2 0.3662
+      3.00 Gyr: k2 month 0.0902 year 0.1598 | -Im k2 month 6.62e-02 year 1.50e-02 | h2 0.1515
+      4.57 Gyr: k2 month 0.0397 year 0.1162 | -Im k2 month 3.57e-02 year 1.91e-02 | h2 0.0668
+      tides (estimate on a(t)): largest tidal/radiogenic ratio 7.12e-01 at 562.3 Myr (a = 43.7 R_E); tides > radiogenic until never
+stiff mantle: T_cmb today 1891 K (max 1936 K at 1.00 Gyr), lid 479 km thick, q today 30.2 mW/m2, min viscosity today 1.0e+16 Pa s, max melt 0.40
+      1.00 Gyr: k2 month 0.1874 year 0.2063 | -Im k2 month 3.57e-02 year 8.47e-03 | h2 0.3147
+      3.00 Gyr: k2 month 0.0835 year 0.1420 | -Im k2 month 5.78e-02 year 1.26e-02 | h2 0.1402
+      4.57 Gyr: k2 month 0.0378 year 0.1031 | -Im k2 month 3.11e-02 year 1.60e-02 | h2 0.0635
+      tides (estimate on a(t)): largest tidal/radiogenic ratio 5.42e-01 at 562.3 Myr (a = 43.7 R_E); tides > radiogenic until never

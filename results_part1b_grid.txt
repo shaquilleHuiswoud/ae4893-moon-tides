@@ -1,0 +1,36 @@
+models where all five observables fit within 1 sigma: 15 of 62475
+within 2 sigma: 117 models, d_lvz 180-280 km, eta_lvz 1.8e+16-3.8e+16 Pa s, mu_mantle 64.5-69.0 GPa
+best fit: mu_mantle = 66.5 GPa, d_lvz = 240 km, eta_lvz = 3.16e+16 Pa s, chi2 = 0.90
+   k2_month    model 0.02406 obs 0.02405 +- 0.00022
+   k2_year     model 0.02606 obs 0.02591 +- 0.00070
+   h2          model 0.04049 obs 0.03870 +- 0.00250
+   imk2_month  model 0.00064 obs 0.00065 +- 0.00006
+   imk2_year   model 0.00055 obs 0.00049 +- 0.00013
+mu_m 60.0 GPa: no model fits all within 1 sigma
+mu_m 60.5 GPa: no model fits all within 1 sigma
+mu_m 61.0 GPa: no model fits all within 1 sigma
+mu_m 61.5 GPa: no model fits all within 1 sigma
+mu_m 62.0 GPa: no model fits all within 1 sigma
+mu_m 62.5 GPa: no model fits all within 1 sigma
+mu_m 63.0 GPa: no model fits all within 1 sigma
+mu_m 63.5 GPa: no model fits all within 1 sigma
+mu_m 64.0 GPa: no model fits all within 1 sigma
+mu_m 64.5 GPa: no model fits all within 1 sigma
+mu_m 65.0 GPa: no model fits all within 1 sigma
+mu_m 65.5 GPa:   1 fits, d_lvz 210-210 km, eta_lvz 2.6e+16-2.6e+16 Pa s
+mu_m 66.0 GPa:   5 fits, d_lvz 210-240 km, eta_lvz 2.6e+16-3.2e+16 Pa s
+mu_m 66.5 GPa:   6 fits, d_lvz 210-250 km, eta_lvz 2.6e+16-3.2e+16 Pa s
+mu_m 67.0 GPa:   3 fits, d_lvz 230-250 km, eta_lvz 2.6e+16-3.2e+16 Pa s
+mu_m 67.5 GPa: no model fits all within 1 sigma
+mu_m 68.0 GPa: no model fits all within 1 sigma
+mu_m 68.5 GPa: no model fits all within 1 sigma
+mu_m 69.0 GPa: no model fits all within 1 sigma
+mu_m 69.5 GPa: no model fits all within 1 sigma
+mu_m 70.0 GPa: no model fits all within 1 sigma
+mu_m 70.5 GPa: no model fits all within 1 sigma
+mu_m 71.0 GPa: no model fits all within 1 sigma
+mu_m 71.5 GPa: no model fits all within 1 sigma
+mu_m 72.0 GPa: no model fits all within 1 sigma
+overall: d_lvz 210-250 km, eta_lvz 2.6e+16-3.2e+16 Pa s, mu_mantle 65.5-67.0 GPa
+LVZ rigidity 20 GPa: best d_lvz = 210 km, eta_lvz = 1.0e+16 Pa s, chi2 = 19.56
+LVZ rigidity 50 GPa: best d_lvz = 210 km, eta_lvz = 3.8e+16 Pa s, chi2 = 11.41
